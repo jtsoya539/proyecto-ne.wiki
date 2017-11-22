@@ -1,1 +1,3 @@
-Welcome to the proyecto-ne wiki!
+Bienvenido a la Wiki del Proyecto NE!
+
+* [[Estándares de Desarrollo|estandares-desarrollo]]

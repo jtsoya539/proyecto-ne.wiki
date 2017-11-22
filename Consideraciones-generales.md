@@ -6,4 +6,4 @@
 
 * Se recomienda utilizar la herramienta PL/SQL Beautifier antes de la compilación de los programas (paquetes, funciones, procedimientos, etc.).
 
-  **Nota:** Se provee un archivo con la configuración de las reglas definidas para el proyecto (Ver Adjuntos).
+  **Nota:** Se provee un archivo con la configuración de las reglas definidas para el proyecto (Ver [[Adjuntos|Adjuntos]]).

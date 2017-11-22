@@ -1,3 +1,3 @@
 Bienvenido a la Wiki del Proyecto NE!
 
-* [[Estándares de Desarrollo|Estándares de Desarrollo]]
+* [[Guía de estilo para Desarrollo|Guía de estilo para Desarrollo]]

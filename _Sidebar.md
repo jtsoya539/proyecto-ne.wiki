@@ -1,0 +1,6 @@
+## [[Guía de estilo para Desarrollo|Guía de estilo para Desarrollo]]
+* [[Consideraciones generales|Consideraciones generales]]
+* [[Nomenclatura|Nomenclatura]]
+* [[Comentarios|Comentarios]]
+* [[Auditoría de tablas|Auditoría de tablas]]
+* [[Adjuntos|Adjuntos]]

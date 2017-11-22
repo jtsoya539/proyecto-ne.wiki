@@ -1,3 +1,4 @@
+# [[Home|Home]]
 ## [[Guía de estilo para Desarrollo|Guía de estilo para Desarrollo]]
 * [[Consideraciones generales|Consideraciones generales]]
 * [[Nomenclatura|Nomenclatura]]

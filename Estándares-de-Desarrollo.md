@@ -1,4 +1,4 @@
-# Introducción
+## Introducción
 A la hora de realizar tareas de desarrollo, mantenimiento, soporte y documentación de código
 en proyectos con equipos de varios desarrolladores, resulta muy conveniente que todos los miembros del equipo conozcan y hagan uso de un mismo estilo de codificación. Esto favorece tanto a la calidad como a la productividad.
 

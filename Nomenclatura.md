@@ -37,6 +37,7 @@ Trigger de auditoría|ga_|Prefijo _ Tabla 1
 Trigger de secuencia|gs_|Prefijo _ Tabla 1
 Trigger Before|gb_|Prefijo _ Tabla 1
 Trigger After|gf_|Prefijo _ Tabla 1
+Trigger Compound|gc_|Prefijo _ Tabla 1
 
 1. Nombre de la tabla sin el prefijo t_
 
